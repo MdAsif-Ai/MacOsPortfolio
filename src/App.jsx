@@ -1,4 +1,5 @@
-import Navbar from "#components/Navbar";
+import { Navbar } from "#components";
+import { Welcome } from "./components";
 
 const App = () => {
   return (
@@ -6,6 +7,7 @@ const App = () => {
       <main>
         <Navbar />
         <h1 className="text-center text-justify">welcome to portfolio</h1>
+        <Welcome />
       </main>
     </div>
   );
