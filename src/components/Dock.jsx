@@ -3,9 +3,11 @@ import { dockApps } from "../constants";
 import { Tooltip } from "react-tooltip";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import useWindowStore from "../store";
 
 function Dock() {
   const dockRef = useRef(null);
+  const { openWindow, closeWindow, windows } = useWindowStore();
 
   // useGSAP(() => {
   //   const dock = dockRef.current;
@@ -102,7 +104,22 @@ function Dock() {
     };
   }, []);
 
-  const toggleApp = (app) => {};
+  const toggleApp = (app) => {
+    if (!app.canOpen) return;
+    const window = windows[app.id];
+
+    if (!window) {
+      console.log("Window not Found for App ");
+      return;
+    }
+
+    if (window.isOpen) {
+      closeWindow(app.id);
+    } else {
+      openWindow(app.id);
+    }
+    console.log(window);
+  };
   return (
     <section id="dock">
       <div ref={dockRef} className="dock-container">
