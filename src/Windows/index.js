@@ -1,5 +1,6 @@
-import Terminal from "./Terminal";
-import Safari from "./Safari";
+import FinderWindow from "./Finder";
 import ResumeWindow from "./Resume";
+import SafariWindow from "./Safari";
+import TerminalWindow from "./Terminal";
 
-export { Terminal, Safari, ResumeWindow };
+export { FinderWindow, ResumeWindow, SafariWindow, TerminalWindow };

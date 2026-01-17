@@ -1,4 +1,4 @@
-import useWindowStore from "../store";
+import useWindowStore from "../store/Window";
 
 function WindowControls({ target }) {
   const { closeWindow } = useWindowStore();

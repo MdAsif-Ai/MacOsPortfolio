@@ -1,6 +1,6 @@
 import { navLinks, navIcons } from "#constants";
 import dayjs from "dayjs";
-import useWindowStore from "../store";
+import useWindowStore from "../store/Window";
 function Navbar() {
   const { openWindow } = useWindowStore();
   return (

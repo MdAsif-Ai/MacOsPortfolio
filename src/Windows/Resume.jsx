@@ -20,7 +20,7 @@ function Resume() {
         <WindowControls target="resume" />
 
         <a
-          href="files/Resume.pdf"
+          href="/files/Resume.pdf"
           download
           className="cursor-pointer"
           title="Download Resume"
@@ -28,7 +28,7 @@ function Resume() {
           <Download className="icon" />
         </a>
       </div>
-      <Document file="files/Resume.pdf">
+      <Document file="/files/Resume.pdf">
         <Page pageNumber={1} renderTextLayer renderAnnotationLayer />
       </Document>
     </>

@@ -1,10 +1,14 @@
-import { Draggable } from "gsap/all";
 import gsap from "gsap";
+import { Draggable } from "gsap/all";
 
 import { Navbar } from "#components";
 import { Dock, Welcome } from "./components";
-import Terminal from "./Windows/Terminal";
-import { ResumeWindow, Safari } from "./Windows";
+import {
+  FinderWindow,
+  ResumeWindow,
+  SafariWindow,
+  TerminalWindow,
+} from "./Windows";
 gsap.registerPlugin(Draggable);
 
 const App = () => {
@@ -15,9 +19,10 @@ const App = () => {
         <Welcome />
         <Dock />
       </main>
-      <Terminal />
-      <Safari />
+      <TerminalWindow />
+      <SafariWindow />
       <ResumeWindow />
+      <FinderWindow />
     </div>
   );
 };

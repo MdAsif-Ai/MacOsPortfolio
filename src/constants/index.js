@@ -438,7 +438,7 @@ const ABOUT_LOCATION = {
 
 const RESUME_LOCATION = {
   id: 3,
-  type: "resume",
+  type: "Resume",
   name: "Resume",
   icon: "/icons/file.svg",
   kind: "folder",
@@ -450,7 +450,7 @@ const RESUME_LOCATION = {
       kind: "file",
       fileType: "pdf",
       // you can add `href` if you want to open a hosted resume
-      // href: "/your/resume/path.pdf",
+      href: "/files/Resume.pdf",
     },
   ],
 };
