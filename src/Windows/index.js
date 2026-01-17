@@ -1,3 +1,5 @@
 import Terminal from "./Terminal";
+import Safari from "./Safari";
+import ResumeWindow from "./Resume";
 
-export { Terminal };
+export { Terminal, Safari, ResumeWindow };
