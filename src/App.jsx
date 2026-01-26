@@ -2,11 +2,12 @@ import gsap from "gsap";
 import { Draggable } from "gsap/all";
 
 import { Navbar } from "#components";
-import { Dock, Welcome } from "./components";
+import { Dock, Home, Welcome } from "./components";
 import {
   ContactWindow,
   FinderWindow,
   ImageWindow,
+  PhotosWindow,
   ResumeWindow,
   SafariWindow,
   TerminalWindow,
@@ -21,6 +22,7 @@ const App = () => {
         <Navbar />
         <Welcome />
         <Dock />
+        <Home />
       </main>
       <TerminalWindow />
       <SafariWindow />
@@ -29,6 +31,7 @@ const App = () => {
       <TextWindow />
       <ImageWindow />
       <ContactWindow />
+      <PhotosWindow />
     </div>
   );
 };

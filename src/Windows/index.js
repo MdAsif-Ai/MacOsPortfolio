@@ -5,6 +5,7 @@ import TerminalWindow from "./Terminal";
 import TextWindow from "./Text";
 import ImageWindow from "./Image";
 import ContactWindow from "./Contact";
+import PhotosWindow from "./Photos";
 
 export {
   FinderWindow,
@@ -14,4 +15,5 @@ export {
   TextWindow,
   ImageWindow,
   ContactWindow,
+  PhotosWindow,
 };
