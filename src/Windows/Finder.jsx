@@ -14,6 +14,13 @@ function Finder() {
     if (item.kind === "folder") return setActiveLocation(item);
     if (["url", "fig"].includes(item.fileType) && item.href)
       return window.open(item.href, "_blank");
+    if (item.fileType === "txt") {
+      return openWindow("txtfile", item);
+    }
+    if (item.fileType === "img") {
+      console.log(item);
+      return openWindow("imgfile", item);
+    }
   };
 
   const renderList = (name, items) => (
